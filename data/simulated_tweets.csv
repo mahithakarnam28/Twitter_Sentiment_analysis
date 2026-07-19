@@ -1,0 +1,501 @@
+tweet_id,username,timestamp,topic,text,likes,retweets
+100000,user_190,2026-02-20 01:37:00,electric cars,"I absolutely love the electric cars, it's amazing! 😍",125,57
+100001,user_174,2026-05-15 20:01:00,local pizza place,"The local pizza place happened today, not sure how I feel about it.",456,139
+100002,user_9,2026-01-06 10:11:00,new Marvel movie,Here is some information about the new Marvel movie for anyone interested.,47,55
+100003,user_7,2026-04-13 04:07:00,cricket match,The cricket match is scheduled for tomorrow according to reports.,101,183
+100004,user_108,2026-02-10 03:07:00,electric cars,The electric cars is scheduled for tomorrow according to reports.,229,150
+100005,user_179,2026-03-18 22:25:00,election debate,"The election debate exceeded my expectations, so happy right now.",174,71
+100006,user_27,2026-01-17 21:12:00,local pizza place,"Best local pizza place experience ever, highly recommend to everyone!",194,24
+100007,user_68,2026-01-08 21:50:00,new AI model,"new AI model was awful, please do better next time.",373,117
+100008,user_21,2026-04-11 11:54:00,college exams,"Can't stop smiling because of the college exams, incredible stuff.",150,160
+100009,user_50,2026-05-09 06:19:00,cricket world cup,"cricket world cup was awful, please do better next time.",35,11
+100010,user_21,2026-02-12 09:04:00,electric cars,"Best electric cars experience ever, highly recommend to everyone!",443,25
+100011,user_163,2026-03-08 09:58:00,traffic in the city,"Not happy at all with the traffic in the city, expected way better.",83,94
+100012,user_69,2026-05-08 18:17:00,new AI model,"Honestly the new AI model made my whole week, love it.",479,174
+100013,user_163,2026-02-01 03:42:00,electric cars,"electric cars was fantastic, great job by everyone involved!",273,186
+100014,user_98,2026-02-19 03:25:00,cricket match,"Can't stop smiling because of the cricket match, incredible stuff.",473,163
+100015,user_176,2026-03-01 00:48:00,online classes,"Just saw an update about the online classes, will share more later.",431,196
+100016,user_81,2026-03-15 00:42:00,iPhone launch,"I absolutely love the iPhone launch, it's amazing! 😍",137,16
+100017,user_81,2026-02-08 16:58:00,cricket match,"People are talking about the cricket match, mixed reactions so far.",335,127
+100018,user_37,2026-02-18 05:16:00,traffic in the city,Here is some information about the traffic in the city for anyone interested.,71,63
+100019,user_68,2026-05-16 23:45:00,online classes,The online classes is scheduled for tomorrow according to reports.,299,109
+100020,user_57,2026-01-26 04:22:00,cricket world cup,"Worst cricket world cup ever, I'm so frustrated right now.",260,126
+100021,user_40,2026-04-25 05:21:00,new Marvel movie,"I absolutely love the new Marvel movie, it's amazing! 😍",81,174
+100022,user_99,2026-03-11 11:19:00,traffic in the city,"The traffic in the city happened today, not sure how I feel about it.",305,119
+100023,user_3,2026-05-04 20:12:00,college exams,"college exams was awful, please do better next time.",369,29
+100024,user_197,2026-04-27 16:24:00,electric cars,electric cars is trending right now on social media.,174,28
+100025,user_117,2026-01-01 14:10:00,election debate,"The election debate was a complete waste of time, terrible experience.",488,184
+100026,user_196,2026-02-02 12:32:00,online classes,"online classes was awful, please do better next time.",259,27
+100027,user_130,2026-04-21 20:37:00,electric cars,"This electric cars is a disaster, extremely annoyed.",101,39
+100028,user_200,2026-04-07 13:09:00,new AI model,"new AI model was fantastic, great job by everyone involved!",470,0
+100029,user_5,2026-01-21 08:45:00,cricket world cup,"Not happy at all with the cricket world cup, expected way better.",475,92
+100030,user_62,2026-04-14 06:49:00,election debate,"I absolutely love the election debate, it's amazing! 😍",484,20
+100031,user_18,2026-05-19 11:07:00,new Marvel movie,Here is some information about the new Marvel movie for anyone interested.,272,196
+100032,user_122,2026-04-11 02:07:00,local pizza place,"Honestly the local pizza place made my whole week, love it.",84,67
+100033,user_55,2026-04-09 04:13:00,college exams,Here is some information about the college exams for anyone interested.,386,186
+100034,user_80,2026-03-14 15:13:00,online classes,"Honestly the online classes made my whole week, love it.",343,166
+100035,user_116,2026-01-23 00:40:00,new AI model,"new AI model was awful, please do better next time.",126,57
+100036,user_151,2026-04-11 20:07:00,new Marvel movie,"I really hate how the new Marvel movie turned out, so disappointing.",117,150
+100037,user_182,2026-04-25 21:19:00,cricket match,"I absolutely love the cricket match, it's amazing! 😍",30,58
+100038,user_19,2026-04-04 14:22:00,new Marvel movie,"Best new Marvel movie experience ever, highly recommend to everyone!",121,71
+100039,user_139,2026-01-25 02:04:00,electric cars,"The electric cars was a complete waste of time, terrible experience.",370,146
+100040,user_122,2026-03-16 02:28:00,cricket world cup,"The cricket world cup was a complete waste of time, terrible experience.",97,24
+100041,user_91,2026-03-19 02:38:00,new Marvel movie,Here is some information about the new Marvel movie for anyone interested.,210,119
+100042,user_168,2026-04-28 15:12:00,online classes,"Honestly the online classes made my whole week, love it.",50,15
+100043,user_28,2026-02-15 06:23:00,traffic in the city,traffic in the city is trending right now on social media.,98,48
+100044,user_109,2026-02-03 09:40:00,college exams,"The college exams was a complete waste of time, terrible experience.",142,118
+100045,user_141,2026-01-18 19:46:00,cricket match,"Can't stop smiling because of the cricket match, incredible stuff.",25,166
+100046,user_193,2026-02-13 00:45:00,college exams,"I absolutely love the college exams, it's amazing! 😍",85,104
+100047,user_103,2026-01-11 16:10:00,weather today,"The weather today was a complete waste of time, terrible experience.",84,97
+100048,user_117,2026-02-21 22:16:00,iPhone launch,"Worst iPhone launch ever, I'm so frustrated right now.",216,178
+100049,user_184,2026-03-30 14:17:00,online classes,"People are talking about the online classes, mixed reactions so far.",79,48
+100050,user_149,2026-05-14 22:29:00,election debate,"I absolutely love the election debate, it's amazing! 😍",277,15
+100051,user_13,2026-04-17 08:18:00,online classes,"I really hate how the online classes turned out, so disappointing.",244,128
+100052,user_131,2026-01-15 14:00:00,college exams,"I absolutely love the college exams, it's amazing! 😍",435,47
+100053,user_173,2026-02-12 19:37:00,new Marvel movie,"The new Marvel movie happened today, not sure how I feel about it.",206,30
+100054,user_153,2026-01-08 05:38:00,cricket world cup,"cricket world cup was fantastic, great job by everyone involved!",317,20
+100055,user_145,2026-04-06 04:04:00,traffic in the city,The traffic in the city is scheduled for tomorrow according to reports.,161,66
+100056,user_81,2026-02-13 10:50:00,cricket match,"People are talking about the cricket match, mixed reactions so far.",135,101
+100057,user_77,2026-03-25 05:38:00,local pizza place,"People are talking about the local pizza place, mixed reactions so far.",161,192
+100058,user_160,2026-04-13 11:45:00,new Marvel movie,"Can't stop smiling because of the new Marvel movie, incredible stuff.",51,18
+100059,user_68,2026-01-25 02:42:00,college exams,"college exams was fantastic, great job by everyone involved!",477,89
+100060,user_73,2026-01-29 17:12:00,new Marvel movie,"Best new Marvel movie experience ever, highly recommend to everyone!",224,139
+100061,user_168,2026-04-07 06:58:00,online classes,"online classes was awful, please do better next time.",4,170
+100062,user_27,2026-01-25 10:43:00,college exams,"This college exams is a disaster, extremely annoyed.",135,29
+100063,user_40,2026-02-19 13:54:00,new Marvel movie,The new Marvel movie is scheduled for tomorrow according to reports.,144,154
+100064,user_53,2026-05-06 03:43:00,cricket match,cricket match is trending right now on social media.,324,67
+100065,user_14,2026-01-17 19:15:00,college exams,"Worst college exams ever, I'm so frustrated right now.",324,108
+100066,user_86,2026-01-24 19:33:00,election debate,"I absolutely love the election debate, it's amazing! 😍",326,67
+100067,user_142,2026-05-09 11:06:00,local pizza place,Here is some information about the local pizza place for anyone interested.,218,143
+100068,user_177,2026-01-28 03:13:00,iPhone launch,"I absolutely love the iPhone launch, it's amazing! 😍",279,9
+100069,user_38,2026-03-20 05:46:00,new AI model,The new AI model is scheduled for tomorrow according to reports.,65,10
+100070,user_92,2026-02-08 05:50:00,election debate,"I really hate how the election debate turned out, so disappointing.",349,63
+100071,user_200,2026-04-12 22:10:00,electric cars,"Best electric cars experience ever, highly recommend to everyone!",452,104
+100072,user_61,2026-01-30 13:58:00,cricket world cup,"Just saw an update about the cricket world cup, will share more later.",499,45
+100073,user_189,2026-03-02 11:20:00,traffic in the city,"The traffic in the city exceeded my expectations, so happy right now.",400,105
+100074,user_69,2026-01-29 23:32:00,electric cars,"Just saw an update about the electric cars, will share more later.",403,179
+100075,user_121,2026-02-10 11:49:00,new Marvel movie,"I really hate how the new Marvel movie turned out, so disappointing.",102,117
+100076,user_58,2026-01-05 07:23:00,new AI model,"The new AI model was a complete waste of time, terrible experience.",337,49
+100077,user_18,2026-02-20 19:30:00,traffic in the city,"Worst traffic in the city ever, I'm so frustrated right now.",179,164
+100078,user_138,2026-03-02 06:48:00,college exams,"This college exams is a disaster, extremely annoyed.",480,7
+100079,user_149,2026-02-18 07:50:00,new Marvel movie,"The new Marvel movie was a complete waste of time, terrible experience.",19,27
+100080,user_187,2026-02-27 02:28:00,cricket world cup,"Worst cricket world cup ever, I'm so frustrated right now.",223,155
+100081,user_148,2026-02-04 14:28:00,college exams,"Can't stop smiling because of the college exams, incredible stuff.",130,11
+100082,user_134,2026-04-09 00:31:00,online classes,"I really hate how the online classes turned out, so disappointing.",351,184
+100083,user_51,2026-03-08 07:18:00,online classes,"People are talking about the online classes, mixed reactions so far.",220,17
+100084,user_81,2026-05-01 18:23:00,electric cars,"electric cars was awful, please do better next time.",434,31
+100085,user_80,2026-05-02 09:41:00,online classes,"online classes was awful, please do better next time.",209,83
+100086,user_142,2026-01-24 04:07:00,traffic in the city,traffic in the city is trending right now on social media.,98,107
+100087,user_192,2026-02-01 16:20:00,electric cars,"This electric cars is a disaster, extremely annoyed.",315,145
+100088,user_1,2026-02-25 07:38:00,election debate,"election debate was awful, please do better next time.",146,53
+100089,user_168,2026-02-28 15:55:00,traffic in the city,The traffic in the city is scheduled for tomorrow according to reports.,238,113
+100090,user_131,2026-03-28 03:22:00,weather today,"Just saw an update about the weather today, will share more later.",406,188
+100091,user_73,2026-04-04 20:02:00,local pizza place,"The local pizza place happened today, not sure how I feel about it.",339,162
+100092,user_193,2026-02-12 18:09:00,cricket world cup,"I really hate how the cricket world cup turned out, so disappointing.",344,79
+100093,user_7,2026-01-09 09:54:00,cricket match,"The cricket match exceeded my expectations, so happy right now.",125,121
+100094,user_107,2026-04-25 15:29:00,cricket world cup,"Can't stop smiling because of the cricket world cup, incredible stuff.",294,49
+100095,user_127,2026-03-14 18:06:00,online classes,Here is some information about the online classes for anyone interested.,124,37
+100096,user_193,2026-01-20 09:41:00,electric cars,"The electric cars happened today, not sure how I feel about it.",398,108
+100097,user_133,2026-03-26 13:38:00,cricket match,"Honestly the cricket match made my whole week, love it.",25,142
+100098,user_35,2026-03-26 14:03:00,cricket match,"Can't stop smiling because of the cricket match, incredible stuff.",341,135
+100099,user_194,2026-03-22 13:37:00,college exams,college exams is trending right now on social media.,313,184
+100100,user_115,2026-01-29 23:22:00,college exams,"college exams was awful, please do better next time.",380,121
+100101,user_164,2026-02-20 11:35:00,weather today,"The weather today was a complete waste of time, terrible experience.",392,199
+100102,user_62,2026-02-19 23:44:00,college exams,"This college exams is a disaster, extremely annoyed.",225,19
+100103,user_70,2026-03-03 03:20:00,online classes,"The online classes was a complete waste of time, terrible experience.",163,138
+100104,user_60,2026-03-11 17:30:00,new Marvel movie,"The new Marvel movie exceeded my expectations, so happy right now.",355,39
+100105,user_107,2026-03-16 04:49:00,online classes,"I absolutely love the online classes, it's amazing! 😍",169,138
+100106,user_53,2026-03-18 11:38:00,weather today,"I really hate how the weather today turned out, so disappointing.",199,197
+100107,user_196,2026-04-15 19:13:00,cricket world cup,"The cricket world cup happened today, not sure how I feel about it.",194,122
+100108,user_193,2026-03-12 23:52:00,iPhone launch,"Worst iPhone launch ever, I'm so frustrated right now.",436,107
+100109,user_140,2026-04-20 19:39:00,college exams,"People are talking about the college exams, mixed reactions so far.",459,56
+100110,user_112,2026-03-30 09:48:00,weather today,"Best weather today experience ever, highly recommend to everyone!",14,99
+100111,user_104,2026-05-12 19:59:00,new AI model,"People are talking about the new AI model, mixed reactions so far.",84,119
+100112,user_7,2026-03-13 17:30:00,local pizza place,The local pizza place is scheduled for tomorrow according to reports.,303,144
+100113,user_165,2026-03-20 00:38:00,electric cars,"I absolutely love the electric cars, it's amazing! 😍",69,118
+100114,user_98,2026-03-01 14:13:00,local pizza place,"Best local pizza place experience ever, highly recommend to everyone!",108,116
+100115,user_72,2026-05-17 21:34:00,new AI model,"Not happy at all with the new AI model, expected way better.",487,107
+100116,user_5,2026-05-17 08:32:00,election debate,"Can't stop smiling because of the election debate, incredible stuff.",276,13
+100117,user_18,2026-04-29 15:33:00,new AI model,"Honestly the new AI model made my whole week, love it.",20,193
+100118,user_6,2026-04-24 02:39:00,iPhone launch,"The iPhone launch exceeded my expectations, so happy right now.",78,61
+100119,user_30,2026-04-13 16:01:00,local pizza place,"This local pizza place is a disaster, extremely annoyed.",485,55
+100120,user_197,2026-03-09 03:43:00,weather today,weather today is trending right now on social media.,85,155
+100121,user_30,2026-01-30 19:30:00,cricket world cup,"People are talking about the cricket world cup, mixed reactions so far.",493,79
+100122,user_80,2026-04-15 19:41:00,new Marvel movie,"The new Marvel movie happened today, not sure how I feel about it.",346,96
+100123,user_20,2026-04-18 18:54:00,traffic in the city,"Just saw an update about the traffic in the city, will share more later.",353,160
+100124,user_198,2026-02-24 21:38:00,cricket match,"Honestly the cricket match made my whole week, love it.",435,175
+100125,user_11,2026-03-05 04:57:00,cricket world cup,"cricket world cup was fantastic, great job by everyone involved!",272,109
+100126,user_130,2026-04-28 21:09:00,electric cars,"I really hate how the electric cars turned out, so disappointing.",174,3
+100127,user_111,2026-03-07 22:25:00,traffic in the city,"I really hate how the traffic in the city turned out, so disappointing.",325,117
+100128,user_46,2026-05-14 14:00:00,online classes,"Can't stop smiling because of the online classes, incredible stuff.",267,166
+100129,user_199,2026-03-30 00:25:00,election debate,The election debate is scheduled for tomorrow according to reports.,238,111
+100130,user_83,2026-02-14 16:35:00,online classes,online classes is trending right now on social media.,425,22
+100131,user_193,2026-03-26 14:20:00,election debate,"The election debate was a complete waste of time, terrible experience.",291,156
+100132,user_8,2026-03-31 23:39:00,electric cars,"Worst electric cars ever, I'm so frustrated right now.",435,83
+100133,user_91,2026-02-17 00:45:00,local pizza place,"The local pizza place was a complete waste of time, terrible experience.",174,71
+100134,user_143,2026-01-02 20:21:00,cricket world cup,cricket world cup is trending right now on social media.,264,48
+100135,user_105,2026-03-30 22:37:00,new Marvel movie,"Honestly the new Marvel movie made my whole week, love it.",284,194
+100136,user_166,2026-05-10 14:05:00,cricket match,Here is some information about the cricket match for anyone interested.,251,114
+100137,user_57,2026-03-15 14:51:00,iPhone launch,"Best iPhone launch experience ever, highly recommend to everyone!",354,62
+100138,user_95,2026-03-28 03:42:00,election debate,The election debate is scheduled for tomorrow according to reports.,283,135
+100139,user_141,2026-03-02 05:14:00,new AI model,"This new AI model is a disaster, extremely annoyed.",180,179
+100140,user_65,2026-02-11 23:14:00,weather today,"Worst weather today ever, I'm so frustrated right now.",61,184
+100141,user_191,2026-04-08 13:13:00,cricket match,"I really hate how the cricket match turned out, so disappointing.",486,195
+100142,user_56,2026-05-15 11:00:00,online classes,"The online classes exceeded my expectations, so happy right now.",247,70
+100143,user_153,2026-02-21 12:26:00,online classes,The online classes is scheduled for tomorrow according to reports.,51,49
+100144,user_46,2026-02-25 00:37:00,election debate,"Best election debate experience ever, highly recommend to everyone!",7,181
+100145,user_12,2026-01-10 22:13:00,college exams,"Best college exams experience ever, highly recommend to everyone!",283,74
+100146,user_193,2026-03-31 08:40:00,online classes,"Honestly the online classes made my whole week, love it.",52,3
+100147,user_123,2026-03-22 04:26:00,cricket world cup,"Not happy at all with the cricket world cup, expected way better.",174,47
+100148,user_30,2026-01-12 21:29:00,iPhone launch,"Not happy at all with the iPhone launch, expected way better.",205,125
+100149,user_176,2026-01-10 18:13:00,new Marvel movie,"People are talking about the new Marvel movie, mixed reactions so far.",77,38
+100150,user_64,2026-01-22 13:31:00,cricket world cup,"I really hate how the cricket world cup turned out, so disappointing.",285,195
+100151,user_159,2026-02-11 02:02:00,traffic in the city,The traffic in the city is scheduled for tomorrow according to reports.,397,133
+100152,user_77,2026-04-18 03:18:00,traffic in the city,"Not happy at all with the traffic in the city, expected way better.",219,78
+100153,user_157,2026-05-15 17:29:00,cricket world cup,"The cricket world cup happened today, not sure how I feel about it.",50,195
+100154,user_68,2026-05-01 05:27:00,cricket match,"Just saw an update about the cricket match, will share more later.",41,40
+100155,user_20,2026-01-29 11:54:00,cricket match,"cricket match was fantastic, great job by everyone involved!",1,104
+100156,user_121,2026-02-23 00:31:00,weather today,The weather today is scheduled for tomorrow according to reports.,16,59
+100157,user_180,2026-03-24 15:41:00,election debate,election debate is trending right now on social media.,36,175
+100158,user_151,2026-05-01 08:45:00,cricket match,"This cricket match is a disaster, extremely annoyed.",411,50
+100159,user_58,2026-04-28 21:33:00,traffic in the city,"traffic in the city was fantastic, great job by everyone involved!",76,68
+100160,user_43,2026-02-25 23:58:00,local pizza place,"I absolutely love the local pizza place, it's amazing! 😍",304,191
+100161,user_32,2026-03-27 07:46:00,cricket world cup,"Not happy at all with the cricket world cup, expected way better.",352,77
+100162,user_129,2026-04-09 07:12:00,online classes,"Worst online classes ever, I'm so frustrated right now.",252,112
+100163,user_111,2026-05-14 17:13:00,new Marvel movie,"The new Marvel movie happened today, not sure how I feel about it.",165,154
+100164,user_59,2026-05-03 18:03:00,election debate,"I absolutely love the election debate, it's amazing! 😍",428,147
+100165,user_69,2026-04-15 21:39:00,cricket world cup,"Honestly the cricket world cup made my whole week, love it.",20,195
+100166,user_167,2026-03-22 12:07:00,local pizza place,"local pizza place was awful, please do better next time.",469,71
+100167,user_163,2026-03-31 12:22:00,local pizza place,Here is some information about the local pizza place for anyone interested.,496,23
+100168,user_86,2026-02-28 10:43:00,weather today,"Not happy at all with the weather today, expected way better.",343,26
+100169,user_178,2026-04-01 04:44:00,local pizza place,"Not happy at all with the local pizza place, expected way better.",147,169
+100170,user_117,2026-01-17 00:44:00,traffic in the city,"The traffic in the city happened today, not sure how I feel about it.",161,64
+100171,user_132,2026-01-01 05:01:00,new AI model,"Can't stop smiling because of the new AI model, incredible stuff.",336,138
+100172,user_49,2026-04-05 09:05:00,weather today,"I really hate how the weather today turned out, so disappointing.",185,159
+100173,user_195,2026-01-10 09:29:00,weather today,Here is some information about the weather today for anyone interested.,104,68
+100174,user_113,2026-05-08 02:42:00,college exams,"Best college exams experience ever, highly recommend to everyone!",248,31
+100175,user_62,2026-05-10 05:05:00,iPhone launch,The iPhone launch is scheduled for tomorrow according to reports.,81,79
+100176,user_105,2026-01-17 23:14:00,college exams,"college exams was fantastic, great job by everyone involved!",115,29
+100177,user_40,2026-04-01 17:26:00,weather today,"Honestly the weather today made my whole week, love it.",477,183
+100178,user_70,2026-03-17 15:18:00,election debate,"People are talking about the election debate, mixed reactions so far.",427,123
+100179,user_142,2026-01-27 07:57:00,weather today,"Can't stop smiling because of the weather today, incredible stuff.",196,48
+100180,user_35,2026-01-13 17:00:00,cricket world cup,"People are talking about the cricket world cup, mixed reactions so far.",141,197
+100181,user_69,2026-01-01 11:12:00,traffic in the city,"traffic in the city was awful, please do better next time.",144,185
+100182,user_169,2026-03-31 03:16:00,election debate,The election debate is scheduled for tomorrow according to reports.,443,38
+100183,user_89,2026-03-02 12:27:00,weather today,Here is some information about the weather today for anyone interested.,282,195
+100184,user_83,2026-02-04 08:14:00,college exams,"Not happy at all with the college exams, expected way better.",357,61
+100185,user_199,2026-03-16 18:42:00,cricket world cup,"The cricket world cup was a complete waste of time, terrible experience.",22,81
+100186,user_98,2026-03-12 06:48:00,online classes,"This online classes is a disaster, extremely annoyed.",339,166
+100187,user_33,2026-04-02 10:32:00,local pizza place,"I really hate how the local pizza place turned out, so disappointing.",494,151
+100188,user_26,2026-04-06 17:54:00,new AI model,"Can't stop smiling because of the new AI model, incredible stuff.",466,116
+100189,user_105,2026-04-30 04:46:00,iPhone launch,"Just saw an update about the iPhone launch, will share more later.",496,39
+100190,user_87,2026-04-24 11:03:00,new Marvel movie,"Worst new Marvel movie ever, I'm so frustrated right now.",354,101
+100191,user_173,2026-04-08 03:25:00,electric cars,"Best electric cars experience ever, highly recommend to everyone!",194,81
+100192,user_139,2026-01-07 12:50:00,electric cars,Here is some information about the electric cars for anyone interested.,316,17
+100193,user_74,2026-02-11 09:54:00,cricket match,"People are talking about the cricket match, mixed reactions so far.",382,23
+100194,user_181,2026-01-19 07:07:00,traffic in the city,"Honestly the traffic in the city made my whole week, love it.",227,42
+100195,user_12,2026-03-01 01:12:00,online classes,"I really hate how the online classes turned out, so disappointing.",407,14
+100196,user_111,2026-01-27 12:00:00,election debate,"Worst election debate ever, I'm so frustrated right now.",125,135
+100197,user_47,2026-01-31 22:40:00,traffic in the city,"People are talking about the traffic in the city, mixed reactions so far.",89,20
+100198,user_175,2026-02-13 20:12:00,cricket world cup,"cricket world cup was awful, please do better next time.",254,149
+100199,user_164,2026-02-16 05:38:00,local pizza place,"Can't stop smiling because of the local pizza place, incredible stuff.",235,65
+100200,user_74,2026-05-04 08:31:00,electric cars,"Can't stop smiling because of the electric cars, incredible stuff.",279,40
+100201,user_151,2026-02-24 11:01:00,new Marvel movie,"Worst new Marvel movie ever, I'm so frustrated right now.",327,108
+100202,user_78,2026-02-06 06:23:00,online classes,"Not happy at all with the online classes, expected way better.",196,123
+100203,user_147,2026-03-07 08:18:00,new Marvel movie,"Can't stop smiling because of the new Marvel movie, incredible stuff.",294,75
+100204,user_169,2026-03-14 01:18:00,online classes,"I really hate how the online classes turned out, so disappointing.",140,2
+100205,user_13,2026-04-21 09:25:00,cricket world cup,"People are talking about the cricket world cup, mixed reactions so far.",381,127
+100206,user_91,2026-02-09 20:50:00,election debate,"election debate was fantastic, great job by everyone involved!",325,48
+100207,user_194,2026-05-12 05:47:00,cricket world cup,"This cricket world cup is a disaster, extremely annoyed.",392,168
+100208,user_25,2026-04-25 05:24:00,electric cars,"Honestly the electric cars made my whole week, love it.",330,10
+100209,user_149,2026-03-08 10:06:00,election debate,"I really hate how the election debate turned out, so disappointing.",374,33
+100210,user_192,2026-03-17 15:21:00,new Marvel movie,"Worst new Marvel movie ever, I'm so frustrated right now.",89,51
+100211,user_136,2026-04-02 08:22:00,local pizza place,local pizza place is trending right now on social media.,467,69
+100212,user_76,2026-05-16 21:46:00,local pizza place,"Not happy at all with the local pizza place, expected way better.",445,86
+100213,user_37,2026-05-18 06:56:00,new Marvel movie,"I really hate how the new Marvel movie turned out, so disappointing.",494,57
+100214,user_102,2026-04-12 10:56:00,electric cars,"People are talking about the electric cars, mixed reactions so far.",187,23
+100215,user_138,2026-01-23 11:58:00,traffic in the city,"Best traffic in the city experience ever, highly recommend to everyone!",232,94
+100216,user_68,2026-04-17 09:58:00,electric cars,"People are talking about the electric cars, mixed reactions so far.",195,163
+100217,user_60,2026-03-27 19:54:00,new AI model,"Honestly the new AI model made my whole week, love it.",12,158
+100218,user_57,2026-04-28 21:38:00,college exams,"college exams was awful, please do better next time.",32,162
+100219,user_167,2026-03-16 07:52:00,weather today,weather today is trending right now on social media.,59,35
+100220,user_127,2026-01-22 03:20:00,iPhone launch,"Best iPhone launch experience ever, highly recommend to everyone!",49,60
+100221,user_117,2026-03-09 12:58:00,college exams,"Can't stop smiling because of the college exams, incredible stuff.",343,190
+100222,user_151,2026-05-16 03:01:00,online classes,Here is some information about the online classes for anyone interested.,372,39
+100223,user_126,2026-04-23 01:49:00,traffic in the city,"The traffic in the city happened today, not sure how I feel about it.",208,71
+100224,user_56,2026-03-22 17:10:00,iPhone launch,iPhone launch is trending right now on social media.,227,60
+100225,user_95,2026-04-10 02:48:00,new AI model,"Honestly the new AI model made my whole week, love it.",461,165
+100226,user_71,2026-02-04 13:17:00,new AI model,"Can't stop smiling because of the new AI model, incredible stuff.",495,31
+100227,user_55,2026-04-27 19:38:00,weather today,"Honestly the weather today made my whole week, love it.",327,152
+100228,user_63,2026-01-23 22:10:00,iPhone launch,"Best iPhone launch experience ever, highly recommend to everyone!",402,144
+100229,user_54,2026-04-17 17:56:00,cricket match,"cricket match was fantastic, great job by everyone involved!",110,59
+100230,user_1,2026-02-20 11:25:00,new AI model,"new AI model was fantastic, great job by everyone involved!",439,37
+100231,user_45,2026-01-21 00:16:00,local pizza place,local pizza place is trending right now on social media.,338,6
+100232,user_61,2026-04-18 04:44:00,local pizza place,"Best local pizza place experience ever, highly recommend to everyone!",165,4
+100233,user_33,2026-05-16 00:36:00,local pizza place,"I really hate how the local pizza place turned out, so disappointing.",215,134
+100234,user_122,2026-03-23 14:32:00,new Marvel movie,"The new Marvel movie happened today, not sure how I feel about it.",398,92
+100235,user_116,2026-04-02 17:18:00,college exams,"The college exams happened today, not sure how I feel about it.",113,157
+100236,user_134,2026-02-24 21:50:00,iPhone launch,"People are talking about the iPhone launch, mixed reactions so far.",234,164
+100237,user_103,2026-03-19 14:25:00,iPhone launch,"Can't stop smiling because of the iPhone launch, incredible stuff.",351,27
+100238,user_19,2026-01-15 16:58:00,weather today,Here is some information about the weather today for anyone interested.,164,155
+100239,user_71,2026-04-24 15:41:00,local pizza place,"The local pizza place exceeded my expectations, so happy right now.",324,149
+100240,user_98,2026-04-19 18:02:00,college exams,college exams is trending right now on social media.,271,75
+100241,user_111,2026-01-19 01:19:00,weather today,The weather today is scheduled for tomorrow according to reports.,406,179
+100242,user_197,2026-04-11 08:49:00,new Marvel movie,"People are talking about the new Marvel movie, mixed reactions so far.",369,55
+100243,user_106,2026-03-03 16:48:00,traffic in the city,"The traffic in the city was a complete waste of time, terrible experience.",423,116
+100244,user_25,2026-02-26 21:32:00,traffic in the city,"This traffic in the city is a disaster, extremely annoyed.",218,80
+100245,user_40,2026-05-06 00:46:00,electric cars,"Worst electric cars ever, I'm so frustrated right now.",472,121
+100246,user_24,2026-03-20 14:53:00,new Marvel movie,"I absolutely love the new Marvel movie, it's amazing! 😍",49,190
+100247,user_143,2026-01-11 22:03:00,online classes,"The online classes was a complete waste of time, terrible experience.",300,143
+100248,user_32,2026-03-16 18:51:00,college exams,"This college exams is a disaster, extremely annoyed.",181,170
+100249,user_74,2026-04-20 07:13:00,traffic in the city,"The traffic in the city happened today, not sure how I feel about it.",159,90
+100250,user_55,2026-01-29 04:01:00,new Marvel movie,The new Marvel movie is scheduled for tomorrow according to reports.,336,123
+100251,user_143,2026-03-08 21:53:00,cricket match,"Best cricket match experience ever, highly recommend to everyone!",58,195
+100252,user_110,2026-04-13 02:53:00,election debate,"Just saw an update about the election debate, will share more later.",498,196
+100253,user_165,2026-04-12 08:25:00,cricket world cup,"People are talking about the cricket world cup, mixed reactions so far.",13,155
+100254,user_8,2026-02-02 20:14:00,electric cars,electric cars is trending right now on social media.,139,179
+100255,user_2,2026-02-03 00:34:00,election debate,"Worst election debate ever, I'm so frustrated right now.",445,36
+100256,user_18,2026-01-26 19:51:00,cricket world cup,Here is some information about the cricket world cup for anyone interested.,379,162
+100257,user_136,2026-02-09 03:55:00,iPhone launch,"Honestly the iPhone launch made my whole week, love it.",192,107
+100258,user_95,2026-02-26 17:33:00,weather today,"The weather today was a complete waste of time, terrible experience.",369,83
+100259,user_14,2026-01-29 07:44:00,cricket world cup,"The cricket world cup happened today, not sure how I feel about it.",80,193
+100260,user_21,2026-02-19 12:50:00,cricket world cup,"Honestly the cricket world cup made my whole week, love it.",226,169
+100261,user_114,2026-03-17 09:35:00,traffic in the city,"traffic in the city was awful, please do better next time.",139,55
+100262,user_111,2026-01-21 04:29:00,college exams,"Best college exams experience ever, highly recommend to everyone!",145,173
+100263,user_135,2026-05-02 10:44:00,electric cars,Here is some information about the electric cars for anyone interested.,157,11
+100264,user_15,2026-01-02 09:35:00,cricket match,"cricket match was awful, please do better next time.",104,77
+100265,user_75,2026-03-01 17:35:00,cricket match,"Best cricket match experience ever, highly recommend to everyone!",61,1
+100266,user_45,2026-01-24 12:25:00,weather today,Here is some information about the weather today for anyone interested.,194,136
+100267,user_144,2026-05-02 14:44:00,online classes,"online classes was fantastic, great job by everyone involved!",412,90
+100268,user_11,2026-03-21 09:52:00,new Marvel movie,"This new Marvel movie is a disaster, extremely annoyed.",9,117
+100269,user_110,2026-04-15 09:13:00,new Marvel movie,"new Marvel movie was awful, please do better next time.",207,181
+100270,user_30,2026-03-15 17:36:00,electric cars,"Worst electric cars ever, I'm so frustrated right now.",10,83
+100271,user_177,2026-03-07 20:57:00,local pizza place,Here is some information about the local pizza place for anyone interested.,45,111
+100272,user_151,2026-03-14 21:35:00,new Marvel movie,"Can't stop smiling because of the new Marvel movie, incredible stuff.",268,20
+100273,user_87,2026-02-10 08:03:00,traffic in the city,"This traffic in the city is a disaster, extremely annoyed.",170,199
+100274,user_163,2026-01-21 18:11:00,local pizza place,"local pizza place was fantastic, great job by everyone involved!",271,130
+100275,user_187,2026-04-28 11:59:00,cricket match,"Worst cricket match ever, I'm so frustrated right now.",417,37
+100276,user_66,2026-02-05 21:53:00,cricket match,"The cricket match exceeded my expectations, so happy right now.",88,154
+100277,user_46,2026-04-25 07:33:00,local pizza place,"The local pizza place happened today, not sure how I feel about it.",252,118
+100278,user_175,2026-04-13 18:18:00,cricket world cup,Here is some information about the cricket world cup for anyone interested.,329,162
+100279,user_81,2026-01-28 11:32:00,cricket world cup,"This cricket world cup is a disaster, extremely annoyed.",225,17
+100280,user_78,2026-02-20 00:04:00,weather today,"This weather today is a disaster, extremely annoyed.",302,14
+100281,user_80,2026-03-26 01:23:00,new AI model,"The new AI model happened today, not sure how I feel about it.",231,9
+100282,user_20,2026-04-28 08:35:00,iPhone launch,"Worst iPhone launch ever, I'm so frustrated right now.",442,23
+100283,user_99,2026-03-26 05:37:00,cricket world cup,The cricket world cup is scheduled for tomorrow according to reports.,297,141
+100284,user_147,2026-04-29 15:55:00,online classes,"Can't stop smiling because of the online classes, incredible stuff.",96,82
+100285,user_39,2026-01-12 06:19:00,cricket world cup,"cricket world cup was awful, please do better next time.",230,26
+100286,user_130,2026-04-28 14:58:00,new AI model,"The new AI model happened today, not sure how I feel about it.",88,10
+100287,user_113,2026-04-06 09:41:00,cricket match,Here is some information about the cricket match for anyone interested.,267,156
+100288,user_73,2026-03-12 12:38:00,local pizza place,"Worst local pizza place ever, I'm so frustrated right now.",209,198
+100289,user_14,2026-04-25 20:23:00,new AI model,The new AI model is scheduled for tomorrow according to reports.,331,85
+100290,user_143,2026-05-04 11:53:00,new Marvel movie,"I really hate how the new Marvel movie turned out, so disappointing.",197,72
+100291,user_155,2026-01-28 08:59:00,election debate,"People are talking about the election debate, mixed reactions so far.",170,20
+100292,user_90,2026-02-26 11:25:00,cricket world cup,"Just saw an update about the cricket world cup, will share more later.",495,167
+100293,user_34,2026-04-19 07:46:00,online classes,Here is some information about the online classes for anyone interested.,362,21
+100294,user_165,2026-03-01 19:08:00,election debate,Here is some information about the election debate for anyone interested.,416,32
+100295,user_176,2026-04-06 19:50:00,electric cars,"People are talking about the electric cars, mixed reactions so far.",47,165
+100296,user_93,2026-01-04 07:39:00,electric cars,"electric cars was awful, please do better next time.",185,79
+100297,user_197,2026-03-30 12:33:00,local pizza place,"Best local pizza place experience ever, highly recommend to everyone!",98,57
+100298,user_76,2026-01-19 09:53:00,local pizza place,"I absolutely love the local pizza place, it's amazing! 😍",259,197
+100299,user_10,2026-05-01 12:00:00,college exams,The college exams is scheduled for tomorrow according to reports.,172,196
+100300,user_97,2026-01-29 01:56:00,cricket world cup,"cricket world cup was fantastic, great job by everyone involved!",83,46
+100301,user_185,2026-03-21 16:13:00,online classes,"Just saw an update about the online classes, will share more later.",22,105
+100302,user_61,2026-03-22 20:44:00,new AI model,"People are talking about the new AI model, mixed reactions so far.",312,72
+100303,user_137,2026-02-13 12:56:00,online classes,"The online classes was a complete waste of time, terrible experience.",158,200
+100304,user_174,2026-04-14 20:12:00,weather today,"Best weather today experience ever, highly recommend to everyone!",225,118
+100305,user_136,2026-03-18 05:09:00,election debate,"election debate was awful, please do better next time.",494,41
+100306,user_65,2026-01-10 11:58:00,cricket match,"Just saw an update about the cricket match, will share more later.",328,123
+100307,user_183,2026-04-04 22:02:00,new AI model,"The new AI model happened today, not sure how I feel about it.",435,31
+100308,user_70,2026-03-23 19:06:00,election debate,"The election debate exceeded my expectations, so happy right now.",463,131
+100309,user_57,2026-03-24 03:00:00,local pizza place,"I really hate how the local pizza place turned out, so disappointing.",452,89
+100310,user_102,2026-04-02 09:18:00,iPhone launch,"I really hate how the iPhone launch turned out, so disappointing.",191,60
+100311,user_58,2026-01-06 03:09:00,traffic in the city,"Best traffic in the city experience ever, highly recommend to everyone!",163,25
+100312,user_38,2026-01-26 01:10:00,online classes,online classes is trending right now on social media.,19,73
+100313,user_195,2026-05-09 10:32:00,weather today,"Just saw an update about the weather today, will share more later.",240,114
+100314,user_5,2026-02-16 14:08:00,cricket world cup,"I absolutely love the cricket world cup, it's amazing! 😍",110,38
+100315,user_136,2026-03-19 01:13:00,college exams,The college exams is scheduled for tomorrow according to reports.,56,198
+100316,user_32,2026-01-09 16:37:00,election debate,"Best election debate experience ever, highly recommend to everyone!",122,107
+100317,user_17,2026-01-21 04:20:00,electric cars,Here is some information about the electric cars for anyone interested.,428,127
+100318,user_162,2026-04-04 19:42:00,cricket world cup,"The cricket world cup happened today, not sure how I feel about it.",294,61
+100319,user_110,2026-01-01 06:50:00,online classes,"Best online classes experience ever, highly recommend to everyone!",314,90
+100320,user_48,2026-05-01 22:40:00,cricket match,Here is some information about the cricket match for anyone interested.,342,21
+100321,user_135,2026-04-10 01:07:00,college exams,"I really hate how the college exams turned out, so disappointing.",259,129
+100322,user_121,2026-01-08 22:12:00,college exams,"Can't stop smiling because of the college exams, incredible stuff.",325,99
+100323,user_5,2026-03-07 00:10:00,new AI model,"This new AI model is a disaster, extremely annoyed.",403,17
+100324,user_169,2026-04-25 08:53:00,new AI model,"Honestly the new AI model made my whole week, love it.",53,197
+100325,user_35,2026-01-09 01:42:00,cricket world cup,cricket world cup is trending right now on social media.,180,139
+100326,user_200,2026-05-05 15:25:00,new AI model,"Just saw an update about the new AI model, will share more later.",237,178
+100327,user_35,2026-01-12 11:41:00,weather today,"Just saw an update about the weather today, will share more later.",366,198
+100328,user_52,2026-01-08 23:23:00,weather today,"Best weather today experience ever, highly recommend to everyone!",405,51
+100329,user_132,2026-03-14 11:52:00,iPhone launch,"Worst iPhone launch ever, I'm so frustrated right now.",417,139
+100330,user_193,2026-04-28 18:21:00,weather today,"I really hate how the weather today turned out, so disappointing.",97,73
+100331,user_85,2026-02-19 17:42:00,new AI model,"Honestly the new AI model made my whole week, love it.",63,94
+100332,user_113,2026-03-12 09:16:00,traffic in the city,"This traffic in the city is a disaster, extremely annoyed.",173,47
+100333,user_95,2026-04-05 12:45:00,weather today,Here is some information about the weather today for anyone interested.,136,21
+100334,user_111,2026-04-20 16:09:00,online classes,"I really hate how the online classes turned out, so disappointing.",421,46
+100335,user_27,2026-01-15 13:49:00,college exams,"Worst college exams ever, I'm so frustrated right now.",167,169
+100336,user_155,2026-05-11 15:31:00,election debate,"Not happy at all with the election debate, expected way better.",218,42
+100337,user_115,2026-01-08 17:03:00,online classes,"Worst online classes ever, I'm so frustrated right now.",372,90
+100338,user_164,2026-01-11 10:36:00,cricket world cup,"Worst cricket world cup ever, I'm so frustrated right now.",38,171
+100339,user_132,2026-05-17 12:21:00,electric cars,"Worst electric cars ever, I'm so frustrated right now.",347,40
+100340,user_174,2026-03-21 18:24:00,iPhone launch,"iPhone launch was fantastic, great job by everyone involved!",17,32
+100341,user_94,2026-03-07 22:15:00,new Marvel movie,"Honestly the new Marvel movie made my whole week, love it.",196,145
+100342,user_174,2026-03-23 21:44:00,iPhone launch,"Just saw an update about the iPhone launch, will share more later.",485,94
+100343,user_147,2026-01-26 01:35:00,new AI model,"I really hate how the new AI model turned out, so disappointing.",271,93
+100344,user_72,2026-02-15 10:34:00,traffic in the city,"This traffic in the city is a disaster, extremely annoyed.",491,29
+100345,user_128,2026-04-05 06:03:00,iPhone launch,"Just saw an update about the iPhone launch, will share more later.",198,143
+100346,user_181,2026-03-23 05:47:00,new Marvel movie,"Worst new Marvel movie ever, I'm so frustrated right now.",109,156
+100347,user_52,2026-01-23 07:48:00,election debate,Here is some information about the election debate for anyone interested.,69,18
+100348,user_114,2026-01-16 23:33:00,weather today,"Honestly the weather today made my whole week, love it.",414,174
+100349,user_182,2026-01-12 19:43:00,new AI model,new AI model is trending right now on social media.,281,138
+100350,user_183,2026-05-10 04:07:00,election debate,"The election debate was a complete waste of time, terrible experience.",474,179
+100351,user_131,2026-02-10 19:43:00,electric cars,"Best electric cars experience ever, highly recommend to everyone!",62,51
+100352,user_7,2026-03-07 16:46:00,local pizza place,"Can't stop smiling because of the local pizza place, incredible stuff.",283,146
+100353,user_34,2026-04-22 09:38:00,new AI model,"new AI model was awful, please do better next time.",452,22
+100354,user_184,2026-05-11 20:47:00,new Marvel movie,"Not happy at all with the new Marvel movie, expected way better.",245,134
+100355,user_19,2026-01-23 19:33:00,traffic in the city,"traffic in the city was awful, please do better next time.",497,81
+100356,user_120,2026-05-04 19:26:00,electric cars,"Can't stop smiling because of the electric cars, incredible stuff.",264,88
+100357,user_151,2026-02-03 03:00:00,local pizza place,"People are talking about the local pizza place, mixed reactions so far.",393,33
+100358,user_32,2026-04-05 07:37:00,traffic in the city,"The traffic in the city happened today, not sure how I feel about it.",78,77
+100359,user_182,2026-02-11 01:05:00,local pizza place,"Best local pizza place experience ever, highly recommend to everyone!",177,132
+100360,user_51,2026-04-26 14:36:00,election debate,"Best election debate experience ever, highly recommend to everyone!",489,141
+100361,user_78,2026-04-22 20:28:00,election debate,"Honestly the election debate made my whole week, love it.",273,23
+100362,user_152,2026-04-16 16:52:00,college exams,"Just saw an update about the college exams, will share more later.",78,43
+100363,user_155,2026-03-03 11:04:00,electric cars,"People are talking about the electric cars, mixed reactions so far.",431,144
+100364,user_12,2026-04-27 18:33:00,iPhone launch,"I absolutely love the iPhone launch, it's amazing! 😍",394,147
+100365,user_197,2026-04-15 03:42:00,election debate,"Just saw an update about the election debate, will share more later.",213,158
+100366,user_161,2026-04-10 07:39:00,electric cars,"Can't stop smiling because of the electric cars, incredible stuff.",148,164
+100367,user_176,2026-03-15 22:14:00,election debate,"The election debate was a complete waste of time, terrible experience.",152,116
+100368,user_41,2026-03-22 00:39:00,new Marvel movie,"The new Marvel movie happened today, not sure how I feel about it.",212,123
+100369,user_156,2026-01-27 03:41:00,weather today,"Best weather today experience ever, highly recommend to everyone!",160,183
+100370,user_103,2026-01-24 19:19:00,new AI model,new AI model is trending right now on social media.,389,94
+100371,user_82,2026-02-14 00:10:00,college exams,"The college exams happened today, not sure how I feel about it.",238,31
+100372,user_37,2026-01-18 14:58:00,election debate,"The election debate was a complete waste of time, terrible experience.",25,74
+100373,user_64,2026-01-30 01:44:00,traffic in the city,Here is some information about the traffic in the city for anyone interested.,416,83
+100374,user_49,2026-01-30 00:10:00,cricket world cup,cricket world cup is trending right now on social media.,255,131
+100375,user_128,2026-01-05 05:15:00,weather today,"Worst weather today ever, I'm so frustrated right now.",46,100
+100376,user_56,2026-04-17 04:40:00,college exams,"The college exams was a complete waste of time, terrible experience.",180,12
+100377,user_153,2026-04-30 02:30:00,iPhone launch,"Not happy at all with the iPhone launch, expected way better.",344,120
+100378,user_28,2026-03-20 10:45:00,election debate,"The election debate happened today, not sure how I feel about it.",68,67
+100379,user_94,2026-01-09 05:40:00,online classes,"Not happy at all with the online classes, expected way better.",205,13
+100380,user_93,2026-04-11 17:04:00,cricket world cup,"Just saw an update about the cricket world cup, will share more later.",147,18
+100381,user_196,2026-04-11 02:21:00,traffic in the city,Here is some information about the traffic in the city for anyone interested.,143,159
+100382,user_33,2026-01-18 14:24:00,electric cars,"The electric cars happened today, not sure how I feel about it.",201,95
+100383,user_194,2026-01-27 06:18:00,new AI model,new AI model is trending right now on social media.,101,154
+100384,user_11,2026-01-09 05:56:00,college exams,"college exams was awful, please do better next time.",19,35
+100385,user_133,2026-03-25 04:36:00,online classes,"Not happy at all with the online classes, expected way better.",76,155
+100386,user_157,2026-02-27 23:40:00,college exams,"Best college exams experience ever, highly recommend to everyone!",83,100
+100387,user_152,2026-03-03 05:38:00,cricket world cup,cricket world cup is trending right now on social media.,259,130
+100388,user_145,2026-02-24 13:48:00,college exams,"This college exams is a disaster, extremely annoyed.",243,4
+100389,user_29,2026-03-17 19:53:00,new AI model,"This new AI model is a disaster, extremely annoyed.",298,78
+100390,user_7,2026-04-19 15:56:00,online classes,"People are talking about the online classes, mixed reactions so far.",242,67
+100391,user_59,2026-05-12 07:50:00,electric cars,The electric cars is scheduled for tomorrow according to reports.,26,149
+100392,user_162,2026-05-12 06:53:00,weather today,"weather today was fantastic, great job by everyone involved!",317,198
+100393,user_63,2026-01-06 17:56:00,traffic in the city,"Honestly the traffic in the city made my whole week, love it.",293,179
+100394,user_113,2026-02-27 02:32:00,new Marvel movie,"I absolutely love the new Marvel movie, it's amazing! 😍",214,38
+100395,user_106,2026-04-02 08:28:00,traffic in the city,"Just saw an update about the traffic in the city, will share more later.",396,156
+100396,user_16,2026-05-09 11:34:00,weather today,"People are talking about the weather today, mixed reactions so far.",70,132
+100397,user_170,2026-03-29 02:02:00,cricket match,cricket match is trending right now on social media.,269,96
+100398,user_137,2026-03-04 07:38:00,new AI model,"Can't stop smiling because of the new AI model, incredible stuff.",279,90
+100399,user_165,2026-05-07 05:07:00,electric cars,"People are talking about the electric cars, mixed reactions so far.",135,156
+100400,user_72,2026-04-12 14:19:00,weather today,"The weather today exceeded my expectations, so happy right now.",152,57
+100401,user_54,2026-05-06 15:42:00,election debate,"This election debate is a disaster, extremely annoyed.",360,125
+100402,user_144,2026-05-12 08:59:00,new AI model,"Worst new AI model ever, I'm so frustrated right now.",140,73
+100403,user_140,2026-03-11 02:54:00,new Marvel movie,"People are talking about the new Marvel movie, mixed reactions so far.",458,101
+100404,user_11,2026-02-22 08:40:00,new AI model,"Best new AI model experience ever, highly recommend to everyone!",489,182
+100405,user_168,2026-02-16 16:25:00,new Marvel movie,"Not happy at all with the new Marvel movie, expected way better.",382,122
+100406,user_70,2026-04-13 07:29:00,cricket match,"cricket match was fantastic, great job by everyone involved!",356,69
+100407,user_190,2026-04-17 19:54:00,local pizza place,"local pizza place was fantastic, great job by everyone involved!",122,62
+100408,user_58,2026-04-27 03:13:00,iPhone launch,The iPhone launch is scheduled for tomorrow according to reports.,119,13
+100409,user_184,2026-03-27 23:57:00,new Marvel movie,"Worst new Marvel movie ever, I'm so frustrated right now.",51,174
+100410,user_41,2026-03-16 01:48:00,local pizza place,"local pizza place was fantastic, great job by everyone involved!",334,121
+100411,user_194,2026-02-22 06:59:00,weather today,"Just saw an update about the weather today, will share more later.",164,73
+100412,user_167,2026-04-15 12:25:00,electric cars,"I absolutely love the electric cars, it's amazing! 😍",118,136
+100413,user_45,2026-03-18 01:46:00,online classes,"The online classes happened today, not sure how I feel about it.",451,45
+100414,user_48,2026-05-17 08:26:00,iPhone launch,"Not happy at all with the iPhone launch, expected way better.",492,74
+100415,user_146,2026-04-20 17:35:00,iPhone launch,"Best iPhone launch experience ever, highly recommend to everyone!",54,85
+100416,user_140,2026-04-06 10:46:00,election debate,"This election debate is a disaster, extremely annoyed.",252,34
+100417,user_50,2026-01-21 12:09:00,college exams,"Worst college exams ever, I'm so frustrated right now.",169,41
+100418,user_66,2026-05-11 19:36:00,online classes,"This online classes is a disaster, extremely annoyed.",95,3
+100419,user_146,2026-05-03 18:30:00,online classes,"Worst online classes ever, I'm so frustrated right now.",387,49
+100420,user_104,2026-03-19 20:39:00,local pizza place,"People are talking about the local pizza place, mixed reactions so far.",263,83
+100421,user_25,2026-02-03 15:19:00,new Marvel movie,"This new Marvel movie is a disaster, extremely annoyed.",71,122
+100422,user_67,2026-03-11 19:51:00,new AI model,"I absolutely love the new AI model, it's amazing! 😍",120,114
+100423,user_150,2026-05-12 14:19:00,election debate,"Worst election debate ever, I'm so frustrated right now.",293,2
+100424,user_178,2026-02-13 00:25:00,election debate,election debate is trending right now on social media.,31,170
+100425,user_41,2026-03-15 19:17:00,new Marvel movie,"Worst new Marvel movie ever, I'm so frustrated right now.",351,128
+100426,user_31,2026-04-27 06:34:00,online classes,"This online classes is a disaster, extremely annoyed.",469,75
+100427,user_57,2026-01-25 07:34:00,new AI model,"Just saw an update about the new AI model, will share more later.",244,39
+100428,user_96,2026-03-17 16:51:00,weather today,The weather today is scheduled for tomorrow according to reports.,359,140
+100429,user_56,2026-05-19 16:36:00,weather today,"People are talking about the weather today, mixed reactions so far.",126,174
+100430,user_115,2026-04-07 03:37:00,cricket world cup,"cricket world cup was fantastic, great job by everyone involved!",360,92
+100431,user_16,2026-04-10 16:42:00,new Marvel movie,"The new Marvel movie happened today, not sure how I feel about it.",462,129
+100432,user_39,2026-01-30 22:52:00,cricket match,The cricket match is scheduled for tomorrow according to reports.,167,133
+100433,user_53,2026-05-11 12:15:00,weather today,"Honestly the weather today made my whole week, love it.",298,125
+100434,user_15,2026-03-24 13:04:00,new Marvel movie,Here is some information about the new Marvel movie for anyone interested.,67,131
+100435,user_15,2026-04-12 17:25:00,traffic in the city,"traffic in the city was awful, please do better next time.",236,172
+100436,user_102,2026-02-16 07:44:00,election debate,"The election debate happened today, not sure how I feel about it.",418,0
+100437,user_19,2026-01-09 05:52:00,online classes,"online classes was fantastic, great job by everyone involved!",216,88
+100438,user_16,2026-01-13 13:32:00,online classes,"online classes was fantastic, great job by everyone involved!",478,120
+100439,user_47,2026-01-25 15:41:00,iPhone launch,"Not happy at all with the iPhone launch, expected way better.",392,164
+100440,user_96,2026-03-11 15:04:00,online classes,Here is some information about the online classes for anyone interested.,229,96
+100441,user_170,2026-04-09 04:14:00,traffic in the city,"Honestly the traffic in the city made my whole week, love it.",68,167
+100442,user_138,2026-03-13 13:17:00,new AI model,"The new AI model exceeded my expectations, so happy right now.",270,32
+100443,user_194,2026-01-05 03:19:00,online classes,"I absolutely love the online classes, it's amazing! 😍",500,76
+100444,user_140,2026-03-19 05:02:00,weather today,"People are talking about the weather today, mixed reactions so far.",272,97
+100445,user_89,2026-01-29 05:44:00,cricket match,"Can't stop smiling because of the cricket match, incredible stuff.",141,48
+100446,user_170,2026-03-18 07:41:00,online classes,"I absolutely love the online classes, it's amazing! 😍",314,196
+100447,user_18,2026-01-19 08:49:00,iPhone launch,"The iPhone launch exceeded my expectations, so happy right now.",304,8
+100448,user_181,2026-01-09 20:40:00,weather today,"People are talking about the weather today, mixed reactions so far.",125,189
+100449,user_60,2026-04-09 06:14:00,iPhone launch,"Not happy at all with the iPhone launch, expected way better.",111,193
+100450,user_75,2026-02-12 15:04:00,iPhone launch,"iPhone launch was fantastic, great job by everyone involved!",417,187
+100451,user_154,2026-05-03 10:20:00,cricket world cup,"cricket world cup was awful, please do better next time.",419,82
+100452,user_170,2026-04-05 21:22:00,cricket match,"The cricket match was a complete waste of time, terrible experience.",113,105
+100453,user_143,2026-04-18 17:01:00,election debate,"I really hate how the election debate turned out, so disappointing.",450,188
+100454,user_110,2026-04-12 04:32:00,local pizza place,"People are talking about the local pizza place, mixed reactions so far.",253,12
+100455,user_98,2026-04-06 11:24:00,new AI model,"People are talking about the new AI model, mixed reactions so far.",163,178
+100456,user_77,2026-03-10 12:46:00,traffic in the city,"The traffic in the city was a complete waste of time, terrible experience.",94,193
+100457,user_58,2026-02-24 17:56:00,college exams,"The college exams was a complete waste of time, terrible experience.",439,181
+100458,user_144,2026-03-17 03:00:00,local pizza place,"I really hate how the local pizza place turned out, so disappointing.",495,106
+100459,user_100,2026-02-14 05:03:00,college exams,"Just saw an update about the college exams, will share more later.",130,52
+100460,user_116,2026-03-09 13:15:00,new AI model,"The new AI model happened today, not sure how I feel about it.",47,137
+100461,user_69,2026-03-10 15:52:00,online classes,"I absolutely love the online classes, it's amazing! 😍",344,154
+100462,user_49,2026-05-19 15:54:00,cricket world cup,"I absolutely love the cricket world cup, it's amazing! 😍",300,185
+100463,user_123,2026-02-08 00:39:00,electric cars,"Just saw an update about the electric cars, will share more later.",445,85
+100464,user_49,2026-05-15 23:33:00,election debate,"The election debate exceeded my expectations, so happy right now.",60,191
+100465,user_155,2026-05-09 02:48:00,weather today,"Honestly the weather today made my whole week, love it.",104,101
+100466,user_199,2026-02-21 12:42:00,cricket match,cricket match is trending right now on social media.,194,119
+100467,user_79,2026-02-17 14:46:00,college exams,college exams is trending right now on social media.,184,131
+100468,user_185,2026-03-27 11:14:00,weather today,"I really hate how the weather today turned out, so disappointing.",389,81
+100469,user_106,2026-01-09 07:44:00,cricket match,"Worst cricket match ever, I'm so frustrated right now.",288,56
+100470,user_67,2026-04-11 17:27:00,online classes,"I absolutely love the online classes, it's amazing! 😍",478,149
+100471,user_76,2026-01-28 17:53:00,cricket world cup,Here is some information about the cricket world cup for anyone interested.,100,84
+100472,user_63,2026-04-01 21:28:00,cricket match,"cricket match was awful, please do better next time.",281,167
+100473,user_196,2026-03-30 22:49:00,electric cars,"Worst electric cars ever, I'm so frustrated right now.",494,185
+100474,user_118,2026-01-31 15:01:00,electric cars,Here is some information about the electric cars for anyone interested.,375,90
+100475,user_140,2026-03-30 21:29:00,local pizza place,"Honestly the local pizza place made my whole week, love it.",94,138
+100476,user_9,2026-01-14 12:45:00,electric cars,"electric cars was fantastic, great job by everyone involved!",483,171
+100477,user_36,2026-04-25 19:34:00,iPhone launch,"Can't stop smiling because of the iPhone launch, incredible stuff.",118,17
+100478,user_56,2026-04-03 01:34:00,online classes,"I absolutely love the online classes, it's amazing! 😍",233,95
+100479,user_171,2026-04-23 05:36:00,iPhone launch,"People are talking about the iPhone launch, mixed reactions so far.",467,123
+100480,user_2,2026-04-07 21:16:00,electric cars,"I really hate how the electric cars turned out, so disappointing.",282,105
+100481,user_185,2026-02-20 00:21:00,iPhone launch,"iPhone launch was fantastic, great job by everyone involved!",274,73
+100482,user_173,2026-03-20 09:12:00,iPhone launch,"People are talking about the iPhone launch, mixed reactions so far.",412,45
+100483,user_39,2026-02-13 20:48:00,new Marvel movie,"new Marvel movie was fantastic, great job by everyone involved!",98,158
+100484,user_69,2026-03-14 06:04:00,college exams,"Worst college exams ever, I'm so frustrated right now.",40,95
+100485,user_63,2026-05-07 22:16:00,traffic in the city,"traffic in the city was awful, please do better next time.",115,76
+100486,user_167,2026-05-19 06:40:00,electric cars,"Honestly the electric cars made my whole week, love it.",16,23
+100487,user_142,2026-03-28 15:41:00,traffic in the city,"Not happy at all with the traffic in the city, expected way better.",28,163
+100488,user_22,2026-04-01 23:54:00,iPhone launch,"Just saw an update about the iPhone launch, will share more later.",432,111
+100489,user_25,2026-04-07 03:33:00,electric cars,"electric cars was awful, please do better next time.",470,10
+100490,user_146,2026-03-28 13:29:00,cricket match,"Honestly the cricket match made my whole week, love it.",138,11
+100491,user_140,2026-04-13 14:00:00,new Marvel movie,new Marvel movie is trending right now on social media.,336,8
+100492,user_54,2026-04-17 20:47:00,local pizza place,"I really hate how the local pizza place turned out, so disappointing.",73,192
+100493,user_77,2026-01-30 13:45:00,online classes,"I really hate how the online classes turned out, so disappointing.",288,61
+100494,user_139,2026-03-02 09:20:00,cricket world cup,"This cricket world cup is a disaster, extremely annoyed.",196,193
+100495,user_186,2026-01-15 06:39:00,online classes,"Honestly the online classes made my whole week, love it.",256,190
+100496,user_112,2026-02-12 06:15:00,new AI model,"I absolutely love the new AI model, it's amazing! 😍",429,19
+100497,user_153,2026-03-14 05:13:00,new AI model,The new AI model is scheduled for tomorrow according to reports.,496,198
+100498,user_70,2026-03-24 00:29:00,new AI model,"Honestly the new AI model made my whole week, love it.",251,58
+100499,user_111,2026-02-03 19:30:00,new AI model,Here is some information about the new AI model for anyone interested.,348,149
